@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "312404319458",
+    "project_id": "latroika-4420e",
+    "storage_bucket": "latroika-4420e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:312404319458:android:63bbacad981d7314e852bb",
+        "android_client_info": {
+          "package_name": "com.latroikacustomer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyABjLJKDdsnm2EtMNDLignq-Fqhil6PqqM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

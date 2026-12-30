@@ -1,0 +1,19 @@
+export const LOGO = require('./images/logo.png');
+export const FLAG = require('./images/flag.png');
+
+export const HOME_BLACK_ICON = require('./images/home-black-icon.png');
+export const HOME_SELECTED_ICON = require('./images/home-selected-icon.png');
+export const CART_BLACK_ICON = require('./images/cart-black-icon.png');
+export const CART_SELECTED_ICON = require('./images/cart-selected-icon.png');
+export const USER_BLACK_ICON = require('./images/user-black-icon.png');
+export const USER_SELECTED_ICON = require('./images/user-selected-icon.png');
+export const PAYMENT_BLACK_ICON = require('./images/payment-black-icon.png');
+export const PAYMENT_SELECTED_ICON = require('./images/payment-selected-icon.png');
+export const ADDRESS_BLACK_ICON = require('./images/address-black-icon.png');
+export const ADDRESS_SELECTED_ICON = require('./images/address-selected-icon.png');
+export const CONFIRM_BLACK_ICON = require('./images/confirm-black-icon.png');
+export const CONFIRM_SELECTED_ICON = require('./images/confirm-selected-icon.png');
+export const ACCOUNT_SELECTED_ICON = require('./images/account-selected-icon.png');
+export const SEARCH_ICON = require('./images/search-icon.png');
+export const LOGOUT_ICON = require('./images/logout-icon.png');
+export const EDIT_ICON = require('./images/edit-icon.png');
